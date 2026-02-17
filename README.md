@@ -30,11 +30,11 @@ z = Tr(x) = x + ar·sin(br·x)
 Where:
 - `ar = 0.05 × (r mod 7)`
 - `br = 0.3 × (r mod 5 + 1)`
-- `r` = University Roll Number (102317200 in this implementation)
+- `r` = University Roll Number (102303587 in this implementation)
 
 **Calculated Parameters**:
-- ar = 0.30
-- br = 0.30
+- ar = 0.05
+- br = 0.899999
 
 ### Step 2: Probability Density Function
 
